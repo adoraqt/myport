@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Adora Dumaog | Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pink-primary': '#ec4899',
+                        'pink-light': '#fbcfe8',
+                        'pink-soft': '#f9a8d4',
+                        'pink-bg': '#ffe4f1'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background-image: url('https://placehold.co/1920x900/f9a8d4/ffffff?text=Welcome+to+My+Portfolio');
+            background-size: cover;
+            background-position: center;
+        }
+        .underline-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #ec4899;
+            margin-top: 8px;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="font-sans bg-pink-bg text-gray-800">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-pink-primary">Maria Adora</h1>
+            <div class="hidden md:flex space-x-8 text-gray-700">
+                <a href="#hero" class="hover:text-ppink-primary transition">Home</a>
+                <a href="#about" class="hover:text-pink-primary transition">About</a>
+                <a href="#skills" class="hover:text-pink-primary transition">Skills</a>
+                <a href="#projects" class="hover:text-pink-primary transition">Projects</a>
+                <a href="#contact" class="hover:text-pink-primary transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-bg h-screen flex items-center justify-center text-center relative">
+        <div class="bg-white/70 p-12 rounded-3xl shadow-2xl max-w-2xl">
+            <h1 class="text-5xl font-extrabold text-pink-primary mb-4">Hi, I'm Maria Adora</h1>
+            <p class="text-lg text-gray-700 mb-6">A creative <span class="font-semibold text-pink-primary">Web Designer</span> with a passion for clean UI and aesthetic, user-centered layouts.</p>
+            <a href="#projects" class="px-8 py-3 bg-pink-primary text-white rounded-xl shadow-md hover:bg-pink-soft transition">View My Projects</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-900 underline-title mb-12">About Me</h2>
+
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <img src="adora.jpg" class="w-48 h-48 rounded-full border-4 border-pink-primary shadow-lg object-cover" />
+
+
+                <div class="text-lg text-gray-700 leading-relaxed max-w-2xl">
+                    <p class="mb-4">Hello! I'm <span class="font-semibold text-pink-primary">Maria Adora Dumaog</span>, 22 years old from Gingoog City.</p>
+                    <p class="mb-4">A committed IT student specializing in Web Development, skilled in HTML, CSS, and front-end technologies. I create responsive, user-friendly websites with a strong focus on UI/UX and clear project documentation. Continuously improving my skills, I aim to deliver clean, high-quality web solutions aligned with modern industry standards.</p>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-24 bg-pink-light">
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-gray-900 underline-title mb-12">Skills</h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-pink-primary">
+                    <h3 class="text-xl font-semibold text-pink-primary mb-3">Frontend Basics</h3>
+                    <ul class="text-gray-700 text-sm space-y-1">
+                        <li>HTML / CSS</li>
+                        <li>Tailwind CSS</li>
+                        <li>JavaScript Basics</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-pink-primary">
+                    <h3 class="text-xl font-semibold text-pink-primary mb-3">Design Tools</h3>
+                    <ul class="text-gray-700 text-sm space-y-1">
+                        <li>Figma</li>
+                        <li>Canva</li>
+                        
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-pink-primary">
+                    <h3 class="text-xl font-semibold text-pink-primary mb-3">Documentation</h3>
+                    <ul class="text-gray-700 text-sm space-y-1">
+                        <li>MS Word</li>
+                        <li>Google Docs</li>
+                        <li>Technical Writing</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-md border-t-4 border-pink-primary">
+                    <h3 class="text-xl font-semibold text-pink-primary mb-3">Technical Skills</h3>
+                    <ul class="text-gray-700 text-sm space-y-1">
+                        <li>Responsive Web Design</li>
+                        <li>Troubleshooting computer/software issues</li>
+                        <li>MS Office (Word, Excel, PowerPoint)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-900 underline-title mb-12">Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-pink-soft transition border overflow-hidden">
+                    <img src="https://placehold.co/600x400/f9a8d4/ffffff?text=Web+Design" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Modern Platform UI</h3>
+                        <p class="text-sm text-gray-600 mb-4">A pastel-themed interface designed for academic system mockups.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-pink-soft transition border overflow-hidden">
+                    <img src="https://placehold.co/600x400/ffcce0/ffffff?text=SchedulingSystem" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">Scheduling System</h3>
+                        <p class="text-sm text-gray-600 mb-4">Developed Automated scheduling system for college department of Gingoog City Colleges Inc. (Capstone Project)</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-pink-soft transition border overflow-hidden">
+                    <img src="https://placehold.co/600x400/fbcfe8/ffffff?text=TroubleShooting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">TroubleShooting</h3>
+                        <p class="text-sm text-gray-600 mb-4">Solving basic software errors</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-pink-primary text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12 underline-title text-white">Contact Me</h2>
+
+            <p class="mb-8 text-white/90">Have a question or want to work together? Send me a message!</p>
+
+            <form action="#" method="POST" class="bg-white rounded-2xl p-8 shadow-lg max-w-xl mx-auto text-gray-800">
+                <div class="mb-4">
+                    <label for="name" class="block mb-2 font-semibold">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required
+                        class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-primary">
+                </div>
+
+                <div class="mb-4">
+                    <label for="email" class="block mb-2 font-semibold">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required
+                        class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-primary">
+                </div>
+
+                <div class="mb-4">
+                    <label for="message" class="block mb-2 font-semibold">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required
+                        class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-primary"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3 bg-pink-primary text-white font-semibold rounded-xl hover:bg-pink-soft transition">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white py-6 text-center text-gray-700">
+        &copy; 2025 Maria Adora Dumaog. All rights reserved.
+    </footer>
+
+</body>
+</html>
